@@ -1,0 +1,345 @@
+.wishlist-page {
+  min-height: 100vh;
+  padding: 28px;
+  background: #f6f8f5;
+  color: #17251b;
+  font-family: inherit;
+}
+
+.wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.wishlist-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #47935b;
+}
+
+.wishlist-header h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.wishlist-header p {
+  margin: 0;
+  color: #7b857c;
+  font-size: 14px;
+}
+
+.wishlist-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  background: white;
+  color: #39834b;
+  border: 1px solid #dce5dd;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Overview */
+
+.wishlist-overview {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border: 1px solid #e7ece7;
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 28px;
+}
+
+.wishlist-overview-icon {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: #fff0f1;
+  color: #d44d66;
+  border-radius: 15px;
+}
+
+.wishlist-overview span {
+  color: #7c887e;
+  font-size: 13px;
+}
+
+.wishlist-overview h3 {
+  margin: 6px 0 0;
+  font-size: 22px;
+  color: #243528;
+}
+
+/* Cards */
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.wishlist-card {
+  background: white;
+  border: 1px solid #e5ebe5;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(30, 50, 35, 0.08);
+}
+
+.wishlist-card-image {
+  height: 220px;
+  position: relative;
+  background: #edf4ed;
+  overflow: hidden;
+}
+
+.wishlist-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.wishlist-card:hover .wishlist-card-image img {
+  transform: scale(1.04);
+}
+
+.wishlist-no-image {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: #498c58;
+  background: linear-gradient(135deg, #edf7ee, #e2f0e4);
+}
+
+.wishlist-availability {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  padding: 7px 11px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.wishlist-availability.available {
+  background: #eaf7ed;
+  color: #31804b;
+}
+
+.wishlist-availability.unavailable {
+  background: #fff0ee;
+  color: #c44940;
+}
+
+.wishlist-delete {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: #c44940;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.wishlist-delete:hover {
+  background: #fff0ee;
+}
+
+.wishlist-card-body {
+  padding: 20px;
+}
+
+.wishlist-card-body h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #203125;
+  text-transform: capitalize;
+}
+
+.wishlist-farmer {
+  margin: 0;
+  color: #879287;
+  font-size: 13px;
+}
+
+.wishlist-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.wishlist-price-row strong {
+  font-size: 23px;
+  color: #34834b;
+}
+
+.wishlist-price-row span {
+  font-size: 12px;
+  color: #879287;
+}
+
+.wishlist-quantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 17px;
+  padding: 13px 0;
+  border-top: 1px solid #edf1ed;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.wishlist-quantity span {
+  color: #879287;
+  font-size: 12px;
+}
+
+.wishlist-quantity strong {
+  color: #344c38;
+  font-size: 13px;
+}
+
+.wishlist-buy-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: #39834b;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.wishlist-buy-btn:hover {
+  background: #2c6b3d;
+}
+
+.wishlist-buy-btn:disabled {
+  background: #dfe5df;
+  color: #889288;
+  cursor: not-allowed;
+}
+
+/* Empty / loading */
+
+.wishlist-empty,
+.wishlist-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border: 1px solid #e5ebe5;
+  border-radius: 20px;
+  color: #7d897e;
+}
+
+.wishlist-empty h3 {
+  color: #26372b;
+  margin: 18px 0 8px;
+}
+
+.wishlist-empty p {
+  font-size: 14px;
+}
+
+.wishlist-empty-icon {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  margin: auto;
+  background: #fff0f1;
+  color: #d44d66;
+  border-radius: 50%;
+}
+
+.wishlist-empty button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px 20px;
+  background: #39834b;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wishlist-state.error {
+  color: #c44940;
+}
+
+.wishlist-state button {
+  padding: 10px 18px;
+  border: none;
+  background: #39834b;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .wishlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .wishlist-page {
+    padding: 16px;
+  }
+
+  .wishlist-header {
+    align-items: flex-start;
+  }
+
+  .wishlist-header h1 {
+    font-size: 25px;
+  }
+
+  .wishlist-refresh {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wishlist-card-image {
+    height: 210px;
+  }
+}

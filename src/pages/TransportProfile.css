@@ -1,0 +1,411 @@
+.tp-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7f4;
+  color: #1d2a22;
+}
+
+.tp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.tp-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #648b6b;
+}
+
+.tp-header h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.tp-header p {
+  color: #78837a;
+  margin: 0;
+}
+
+.tp-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: 1px solid #dce5dd;
+  background: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.tp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  align-items: start;
+  gap: 24px;
+}
+
+.tp-main,
+.tp-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.tp-card {
+  background: #fff;
+  border: 1px solid #e5ebe5;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.tp-card-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.tp-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: #eaf4eb;
+  color: #397b45;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+
+.tp-card-title h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.tp-card-title p {
+  margin: 0;
+  color: #7b857d;
+  font-size: 13px;
+}
+
+.tp-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tp-field.full {
+  grid-column: 1 / -1;
+}
+
+.tp-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #435148;
+}
+
+.tp-field input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dfe6df;
+  border-radius: 11px;
+  padding: 13px 14px;
+  font-size: 14px;
+  outline: none;
+  color: #24332a;
+  background: #fff;
+}
+
+.tp-field input:focus {
+  border-color: #70a77a;
+  box-shadow: 0 0 0 3px rgba(112, 167, 122, 0.12);
+}
+
+.tp-field input::placeholder {
+  color: #a3aca4;
+}
+
+.tp-field small {
+  font-size: 12px;
+  color: #818b83;
+  line-height: 1.5;
+}
+
+.tp-input-icon {
+  position: relative;
+}
+
+.tp-input-icon svg {
+  position: absolute;
+  top: 50%;
+  left: 13px;
+  transform: translateY(-50%);
+  color: #849187;
+}
+
+.tp-input-icon input {
+  padding-left: 40px;
+}
+
+.tp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tp-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tp-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tp-save {
+  background: #fff;
+  border: 1px solid #dce5dd !important;
+  color: #31483a;
+}
+
+.tp-save:hover {
+  background: #eaf4eb;
+}
+
+.tp-submit {
+  background: #317c43;
+  color: white;
+}
+
+.tp-submit:hover {
+  background: #266735;
+}
+
+.tp-verification {
+  text-align: center;
+}
+
+.tp-verify-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  background: #eaf4eb;
+  color: #3c8148;
+  border-radius: 20px;
+}
+
+.tp-verification h2,
+.tp-completion h2,
+.tp-tips h2 {
+  font-size: 19px;
+  margin: 0 0 16px;
+}
+
+.tp-verification p {
+  font-size: 13px;
+  color: #78837a;
+  line-height: 1.6;
+  margin: 15px 0 0;
+}
+
+.tp-badge {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.tp-badge.not-submitted {
+  background: #f0f2f0;
+  color: #667166;
+}
+
+.tp-badge.pending {
+  background: #fff3d9;
+  color: #99701c;
+}
+
+.tp-badge.verified {
+  background: #e4f5e8;
+  color: #287a3b;
+}
+
+.tp-badge.rejected {
+  background: #fde8e8;
+  color: #b13c3c;
+}
+
+.tp-rejection {
+  margin-top: 18px;
+  padding: 14px;
+  text-align: left;
+  background: #fff0f0;
+  border-radius: 12px;
+}
+
+.tp-rejection strong {
+  color: #a33b3b;
+  font-size: 13px;
+}
+
+.tp-rejection p {
+  color: #8c4444;
+  margin: 8px 0 0;
+}
+
+.tp-progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.tp-progress-header strong {
+  color: #367a43;
+}
+
+.tp-progress {
+  width: 100%;
+  height: 9px;
+  border-radius: 20px;
+  background: #edf1ed;
+  overflow: hidden;
+}
+
+.tp-progress div {
+  height: 100%;
+  background: #438b51;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.tp-completion p {
+  color: #78837a;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.tp-tips ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.tp-tips li {
+  font-size: 13px;
+  color: #69766c;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.tp-alert {
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.tp-alert-error {
+  background: #fff0f0;
+  color: #b52c2c;
+}
+
+.tp-alert-success {
+  background: #e8f6eb;
+  color: #287a3b;
+}
+
+.tp-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 300px;
+  color: #398148;
+}
+
+.tp-spin {
+  animation: tp-spin 1s linear infinite;
+}
+
+@keyframes tp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1100px) {
+  .tp-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .tp-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tp-tips {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 650px) {
+  .tp-page {
+    padding: 18px;
+  }
+
+  .tp-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tp-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tp-field.full {
+    grid-column: auto;
+  }
+
+  .tp-sidebar {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tp-card {
+    padding: 20px;
+  }
+
+  .tp-actions {
+    flex-direction: column;
+  }
+
+  .tp-actions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,369 @@
+.leaf-page {
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #f5f8f1;
+  color: #233d2c;
+  font-family: Arial, sans-serif;
+}
+
+.leaf-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 auto 28px;
+  max-width: 1350px;
+}
+
+.leaf-eyebrow {
+  color: #43894d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.leaf-header h1 {
+  margin: 8px 0;
+  font-size: clamp(30px, 4vw, 40px);
+}
+
+.leaf-header > div:first-child > p:last-child {
+  color: #748175;
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+.leaf-header-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  border-radius: 22px;
+  background: #e3f2dc;
+  font-size: 38px;
+}
+
+.leaf-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 22px;
+  max-width: 1350px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.leaf-panel {
+  background: #fff;
+  border: 1px solid #e1e9dd;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(32, 65, 39, 0.04);
+  min-width: 0;
+}
+
+.leaf-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 24px;
+}
+
+.leaf-step {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #eaf5e5;
+  color: #347743;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.leaf-panel-heading h2 {
+  margin: 1px 0 7px;
+  font-size: 20px;
+}
+
+.leaf-panel-heading p {
+  color: #7b877c;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.leaf-field {
+  display: block;
+  margin-bottom: 18px;
+  color: #3b5442;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.leaf-field > span {
+  color: #899389;
+  font-weight: 400;
+}
+
+.leaf-field input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 9px;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #d8e3d5;
+  outline: none;
+  font-size: 14px;
+}
+
+.leaf-field input:focus {
+  border-color: #4a9655;
+  box-shadow: 0 0 0 3px rgba(74, 150, 85, 0.12);
+}
+
+.leaf-upload-area {
+  display: block;
+  min-height: 255px;
+  border: 2px dashed #bfd5b9;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f9fcf7;
+  cursor: pointer;
+}
+
+.leaf-upload-placeholder {
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.leaf-upload-icon {
+  font-size: 36px;
+}
+
+.leaf-upload-placeholder strong {
+  font-size: 15px;
+}
+
+.leaf-upload-placeholder > span:last-child {
+  color: #849084;
+  font-size: 12px;
+}
+
+.leaf-preview {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+}
+
+.leaf-file-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+.leaf-file-info button {
+  border: 0;
+  background: none;
+  color: #b14232;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.leaf-photo-tips {
+  background: #f4f8ef;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 18px;
+}
+
+.leaf-photo-tips strong {
+  font-size: 13px;
+}
+
+.leaf-photo-tips p {
+  color: #748174;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.leaf-analyse-button {
+  width: 100%;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 10px;
+  padding: 15px;
+  background: #287342;
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.leaf-analyse-button:hover {
+  background: #205d35;
+}
+
+.leaf-analyse-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.leaf-result-empty {
+  min-height: 400px;
+  border-radius: 13px;
+  background: #f9fbf7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.leaf-result-empty h3 {
+  color: #405c46;
+  margin: 16px 0 8px;
+}
+
+.leaf-result-empty p {
+  color: #879286;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.leaf-empty-leaf,
+.leaf-loading-icon {
+  font-size: 44px;
+}
+
+.leaf-result-banner {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: #edf8e9;
+  padding: 15px;
+  border-radius: 11px;
+  color: #2e6b3e;
+  margin-bottom: 20px;
+}
+
+.leaf-result-banner > span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: #d2edcc;
+  border-radius: 50%;
+}
+
+.leaf-result-banner p {
+  margin: 5px 0 0;
+  color: #66816b;
+  font-size: 12px;
+}
+
+.leaf-result-item {
+  padding: 15px 0;
+  border-bottom: 1px solid #e9eee6;
+}
+
+.leaf-result-item h3 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #376744;
+}
+
+.leaf-result-item p {
+  margin: 0;
+  color: #586a5b;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.leaf-disclaimer {
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 9px;
+  background: #fff8e8;
+  color: #816b37;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.leaf-alert {
+  max-width: 1350px;
+  margin: 0 auto 20px;
+  padding: 14px 16px;
+  border-radius: 10px;
+}
+
+.leaf-alert p {
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+.leaf-error {
+  color: #963d31;
+  background: #fff0ed;
+  border: 1px solid #f0cdc6;
+}
+
+.leaf-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #7b887b;
+  font-size: 12px;
+  text-align: center;
+  margin: 26px auto 0;
+  max-width: 1350px;
+}
+
+@media (max-width: 850px) {
+  .leaf-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .leaf-result-empty {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 560px) {
+  .leaf-page {
+    padding: 16px;
+  }
+
+  .leaf-header-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 15px;
+    font-size: 27px;
+  }
+
+  .leaf-panel {
+    padding: 17px;
+  }
+}
